@@ -1,0 +1,62 @@
+[
+  {
+    "neighborhood": "Downtown",
+    "count": 5766
+  },
+  {
+    "neighborhood": "Midtown",
+    "count": 3661
+  },
+  {
+    "neighborhood": "Perkerson",
+    "count": 3632
+  },
+  {
+    "neighborhood": "Old Fourth Ward",
+    "count": 1574
+  },
+  {
+    "neighborhood": "Lindbergh/Morosgo",
+    "count": 1503
+  },
+  {
+    "neighborhood": "West End",
+    "count": 1206
+  },
+  {
+    "neighborhood": "Mechanicsville",
+    "count": 1149
+  },
+  {
+    "neighborhood": "English Avenue",
+    "count": 1055
+  },
+  {
+    "neighborhood": "Sweet Auburn",
+    "count": 1029
+  },
+  {
+    "neighborhood": "Marietta Street Artery",
+    "count": 1004
+  },
+  {
+    "neighborhood": "North Buckhead",
+    "count": 992
+  },
+  {
+    "neighborhood": "Grant Park",
+    "count": 858
+  },
+  {
+    "neighborhood": "Historic Westin Heights/Bankhead",
+    "count": 820
+  },
+  {
+    "neighborhood": "Grove Park",
+    "count": 804
+  },
+  {
+    "neighborhood": "Pittsburgh",
+    "count": 727
+  }
+]

@@ -1,0 +1,61 @@
+[
+  {
+    "year": 2021,
+    "total": 49449,
+    "categories": {
+      "Person": 7350,
+      "Property": 30088,
+      "Society": 7105,
+      "Unspecified": 4906
+    }
+  },
+  {
+    "year": 2022,
+    "total": 51916,
+    "categories": {
+      "Person": 7705,
+      "Property": 30414,
+      "Society": 6559,
+      "Unspecified": 7238
+    }
+  },
+  {
+    "year": 2023,
+    "total": 50140,
+    "categories": {
+      "Person": 7144,
+      "Property": 31566,
+      "Society": 5350,
+      "Unspecified": 6080
+    }
+  },
+  {
+    "year": 2024,
+    "total": 53978,
+    "categories": {
+      "Person": 7139,
+      "Property": 30289,
+      "Society": 7589,
+      "Unspecified": 8961
+    }
+  },
+  {
+    "year": 2025,
+    "total": 64940,
+    "categories": {
+      "Person": 8480,
+      "Property": 27484,
+      "Society": 18904,
+      "Unspecified": 10072
+    }
+  },
+  {
+    "year": 2026,
+    "total": 33736,
+    "categories": {
+      "Person": 6167,
+      "Property": 16151,
+      "Society": 11418
+    }
+  }
+]

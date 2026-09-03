@@ -1,0 +1,62 @@
+[
+  {
+    "offense": "All Other Offenses",
+    "count": 9824
+  },
+  {
+    "offense": "Drug/Narcotic Violations",
+    "count": 4567
+  },
+  {
+    "offense": "Disorderly Conduct",
+    "count": 1587
+  },
+  {
+    "offense": "Weapon Law Violations",
+    "count": 1106
+  },
+  {
+    "offense": "Drug Equipment Violations",
+    "count": 674
+  },
+  {
+    "offense": "Driving Under the Influence",
+    "count": 605
+  },
+  {
+    "offense": "Liquor Law Violations",
+    "count": 220
+  },
+  {
+    "offense": "Curfew/Loitering/Vagrancy Violations",
+    "count": 187
+  },
+  {
+    "offense": "Drunkenness",
+    "count": 50
+  },
+  {
+    "offense": "Pornography/Obscene Material",
+    "count": 42
+  },
+  {
+    "offense": "Animal Cruelty",
+    "count": 22
+  },
+  {
+    "offense": "Peeping Tom",
+    "count": 10
+  },
+  {
+    "offense": "Operating/Promoting/Assisting Gambling",
+    "count": 5
+  },
+  {
+    "offense": "Gambling Equipment Violations",
+    "count": 3
+  },
+  {
+    "offense": "Prostitution",
+    "count": 2
+  }
+]

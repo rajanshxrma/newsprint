@@ -1,0 +1,50 @@
+[
+  {
+    "neighborhood": "Downtown",
+    "count": 1112
+  },
+  {
+    "neighborhood": "Unspecified",
+    "count": 791
+  },
+  {
+    "neighborhood": "Midtown",
+    "count": 705
+  },
+  {
+    "neighborhood": "Old Fourth Ward",
+    "count": 270
+  },
+  {
+    "neighborhood": "English Avenue",
+    "count": 196
+  },
+  {
+    "neighborhood": "Lindbergh/Morosgo",
+    "count": 193
+  },
+  {
+    "neighborhood": "West End",
+    "count": 181
+  },
+  {
+    "neighborhood": "Mechanicsville",
+    "count": 168
+  },
+  {
+    "neighborhood": "Marietta Street Artery",
+    "count": 164
+  },
+  {
+    "neighborhood": "Sweet Auburn",
+    "count": 156
+  },
+  {
+    "neighborhood": "Castleberry Hill",
+    "count": 141
+  },
+  {
+    "neighborhood": "Grove Park",
+    "count": 138
+  }
+]

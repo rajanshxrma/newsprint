@@ -1,0 +1,836 @@
+{
+  "Person": [
+    {
+      "yearMonth": "2021-01",
+      "count": 570
+    },
+    {
+      "yearMonth": "2021-02",
+      "count": 485
+    },
+    {
+      "yearMonth": "2021-03",
+      "count": 619
+    },
+    {
+      "yearMonth": "2021-04",
+      "count": 562
+    },
+    {
+      "yearMonth": "2021-05",
+      "count": 631
+    },
+    {
+      "yearMonth": "2021-06",
+      "count": 659
+    },
+    {
+      "yearMonth": "2021-07",
+      "count": 718
+    },
+    {
+      "yearMonth": "2021-08",
+      "count": 684
+    },
+    {
+      "yearMonth": "2021-09",
+      "count": 599
+    },
+    {
+      "yearMonth": "2021-10",
+      "count": 658
+    },
+    {
+      "yearMonth": "2021-11",
+      "count": 533
+    },
+    {
+      "yearMonth": "2021-12",
+      "count": 632
+    },
+    {
+      "yearMonth": "2022-01",
+      "count": 586
+    },
+    {
+      "yearMonth": "2022-02",
+      "count": 571
+    },
+    {
+      "yearMonth": "2022-03",
+      "count": 652
+    },
+    {
+      "yearMonth": "2022-04",
+      "count": 617
+    },
+    {
+      "yearMonth": "2022-05",
+      "count": 778
+    },
+    {
+      "yearMonth": "2022-06",
+      "count": 710
+    },
+    {
+      "yearMonth": "2022-07",
+      "count": 671
+    },
+    {
+      "yearMonth": "2022-08",
+      "count": 698
+    },
+    {
+      "yearMonth": "2022-09",
+      "count": 624
+    },
+    {
+      "yearMonth": "2022-10",
+      "count": 665
+    },
+    {
+      "yearMonth": "2022-11",
+      "count": 579
+    },
+    {
+      "yearMonth": "2022-12",
+      "count": 554
+    },
+    {
+      "yearMonth": "2023-01",
+      "count": 592
+    },
+    {
+      "yearMonth": "2023-02",
+      "count": 489
+    },
+    {
+      "yearMonth": "2023-03",
+      "count": 547
+    },
+    {
+      "yearMonth": "2023-04",
+      "count": 601
+    },
+    {
+      "yearMonth": "2023-05",
+      "count": 666
+    },
+    {
+      "yearMonth": "2023-06",
+      "count": 594
+    },
+    {
+      "yearMonth": "2023-07",
+      "count": 690
+    },
+    {
+      "yearMonth": "2023-08",
+      "count": 647
+    },
+    {
+      "yearMonth": "2023-09",
+      "count": 646
+    },
+    {
+      "yearMonth": "2023-10",
+      "count": 593
+    },
+    {
+      "yearMonth": "2023-11",
+      "count": 527
+    },
+    {
+      "yearMonth": "2023-12",
+      "count": 552
+    },
+    {
+      "yearMonth": "2024-01",
+      "count": 509
+    },
+    {
+      "yearMonth": "2024-02",
+      "count": 502
+    },
+    {
+      "yearMonth": "2024-03",
+      "count": 556
+    },
+    {
+      "yearMonth": "2024-04",
+      "count": 631
+    },
+    {
+      "yearMonth": "2024-05",
+      "count": 611
+    },
+    {
+      "yearMonth": "2024-06",
+      "count": 641
+    },
+    {
+      "yearMonth": "2024-07",
+      "count": 622
+    },
+    {
+      "yearMonth": "2024-08",
+      "count": 677
+    },
+    {
+      "yearMonth": "2024-09",
+      "count": 657
+    },
+    {
+      "yearMonth": "2024-10",
+      "count": 592
+    },
+    {
+      "yearMonth": "2024-11",
+      "count": 564
+    },
+    {
+      "yearMonth": "2024-12",
+      "count": 577
+    },
+    {
+      "yearMonth": "2025-01",
+      "count": 597
+    },
+    {
+      "yearMonth": "2025-02",
+      "count": 563
+    },
+    {
+      "yearMonth": "2025-03",
+      "count": 675
+    },
+    {
+      "yearMonth": "2025-04",
+      "count": 681
+    },
+    {
+      "yearMonth": "2025-05",
+      "count": 790
+    },
+    {
+      "yearMonth": "2025-06",
+      "count": 654
+    },
+    {
+      "yearMonth": "2025-07",
+      "count": 715
+    },
+    {
+      "yearMonth": "2025-08",
+      "count": 752
+    },
+    {
+      "yearMonth": "2025-09",
+      "count": 779
+    },
+    {
+      "yearMonth": "2025-10",
+      "count": 767
+    },
+    {
+      "yearMonth": "2025-11",
+      "count": 784
+    },
+    {
+      "yearMonth": "2025-12",
+      "count": 723
+    },
+    {
+      "yearMonth": "2026-01",
+      "count": 668
+    },
+    {
+      "yearMonth": "2026-02",
+      "count": 648
+    },
+    {
+      "yearMonth": "2026-03",
+      "count": 842
+    },
+    {
+      "yearMonth": "2026-04",
+      "count": 849
+    },
+    {
+      "yearMonth": "2026-05",
+      "count": 855
+    },
+    {
+      "yearMonth": "2026-06",
+      "count": 727
+    },
+    {
+      "yearMonth": "2026-07",
+      "count": 722
+    },
+    {
+      "yearMonth": "2026-08",
+      "count": 811
+    },
+    {
+      "yearMonth": "2026-09",
+      "count": 45
+    }
+  ],
+  "Property": [
+    {
+      "yearMonth": "2021-01",
+      "count": 2884
+    },
+    {
+      "yearMonth": "2021-02",
+      "count": 2226
+    },
+    {
+      "yearMonth": "2021-03",
+      "count": 2204
+    },
+    {
+      "yearMonth": "2021-04",
+      "count": 2036
+    },
+    {
+      "yearMonth": "2021-05",
+      "count": 2221
+    },
+    {
+      "yearMonth": "2021-06",
+      "count": 2231
+    },
+    {
+      "yearMonth": "2021-07",
+      "count": 2799
+    },
+    {
+      "yearMonth": "2021-08",
+      "count": 2818
+    },
+    {
+      "yearMonth": "2021-09",
+      "count": 2759
+    },
+    {
+      "yearMonth": "2021-10",
+      "count": 2767
+    },
+    {
+      "yearMonth": "2021-11",
+      "count": 2553
+    },
+    {
+      "yearMonth": "2021-12",
+      "count": 2590
+    },
+    {
+      "yearMonth": "2022-01",
+      "count": 2483
+    },
+    {
+      "yearMonth": "2022-02",
+      "count": 2194
+    },
+    {
+      "yearMonth": "2022-03",
+      "count": 2244
+    },
+    {
+      "yearMonth": "2022-04",
+      "count": 2251
+    },
+    {
+      "yearMonth": "2022-05",
+      "count": 2537
+    },
+    {
+      "yearMonth": "2022-06",
+      "count": 2645
+    },
+    {
+      "yearMonth": "2022-07",
+      "count": 2746
+    },
+    {
+      "yearMonth": "2022-08",
+      "count": 2642
+    },
+    {
+      "yearMonth": "2022-09",
+      "count": 2676
+    },
+    {
+      "yearMonth": "2022-10",
+      "count": 2688
+    },
+    {
+      "yearMonth": "2022-11",
+      "count": 2675
+    },
+    {
+      "yearMonth": "2022-12",
+      "count": 2633
+    },
+    {
+      "yearMonth": "2023-01",
+      "count": 2498
+    },
+    {
+      "yearMonth": "2023-02",
+      "count": 2318
+    },
+    {
+      "yearMonth": "2023-03",
+      "count": 2458
+    },
+    {
+      "yearMonth": "2023-04",
+      "count": 2641
+    },
+    {
+      "yearMonth": "2023-05",
+      "count": 2815
+    },
+    {
+      "yearMonth": "2023-06",
+      "count": 2637
+    },
+    {
+      "yearMonth": "2023-07",
+      "count": 2735
+    },
+    {
+      "yearMonth": "2023-08",
+      "count": 2779
+    },
+    {
+      "yearMonth": "2023-09",
+      "count": 2643
+    },
+    {
+      "yearMonth": "2023-10",
+      "count": 2763
+    },
+    {
+      "yearMonth": "2023-11",
+      "count": 2515
+    },
+    {
+      "yearMonth": "2023-12",
+      "count": 2764
+    },
+    {
+      "yearMonth": "2024-01",
+      "count": 2691
+    },
+    {
+      "yearMonth": "2024-02",
+      "count": 2458
+    },
+    {
+      "yearMonth": "2024-03",
+      "count": 2310
+    },
+    {
+      "yearMonth": "2024-04",
+      "count": 2373
+    },
+    {
+      "yearMonth": "2024-05",
+      "count": 2923
+    },
+    {
+      "yearMonth": "2024-06",
+      "count": 2629
+    },
+    {
+      "yearMonth": "2024-07",
+      "count": 2432
+    },
+    {
+      "yearMonth": "2024-08",
+      "count": 2568
+    },
+    {
+      "yearMonth": "2024-09",
+      "count": 2377
+    },
+    {
+      "yearMonth": "2024-10",
+      "count": 2524
+    },
+    {
+      "yearMonth": "2024-11",
+      "count": 2478
+    },
+    {
+      "yearMonth": "2024-12",
+      "count": 2526
+    },
+    {
+      "yearMonth": "2025-01",
+      "count": 2199
+    },
+    {
+      "yearMonth": "2025-02",
+      "count": 1983
+    },
+    {
+      "yearMonth": "2025-03",
+      "count": 2280
+    },
+    {
+      "yearMonth": "2025-04",
+      "count": 2419
+    },
+    {
+      "yearMonth": "2025-05",
+      "count": 2539
+    },
+    {
+      "yearMonth": "2025-06",
+      "count": 2420
+    },
+    {
+      "yearMonth": "2025-07",
+      "count": 2412
+    },
+    {
+      "yearMonth": "2025-08",
+      "count": 2259
+    },
+    {
+      "yearMonth": "2025-09",
+      "count": 2249
+    },
+    {
+      "yearMonth": "2025-10",
+      "count": 2367
+    },
+    {
+      "yearMonth": "2025-11",
+      "count": 2083
+    },
+    {
+      "yearMonth": "2025-12",
+      "count": 2274
+    },
+    {
+      "yearMonth": "2026-01",
+      "count": 1869
+    },
+    {
+      "yearMonth": "2026-02",
+      "count": 1800
+    },
+    {
+      "yearMonth": "2026-03",
+      "count": 2151
+    },
+    {
+      "yearMonth": "2026-04",
+      "count": 2111
+    },
+    {
+      "yearMonth": "2026-05",
+      "count": 2209
+    },
+    {
+      "yearMonth": "2026-06",
+      "count": 2025
+    },
+    {
+      "yearMonth": "2026-07",
+      "count": 1996
+    },
+    {
+      "yearMonth": "2026-08",
+      "count": 1878
+    },
+    {
+      "yearMonth": "2026-09",
+      "count": 112
+    }
+  ],
+  "Society": [
+    {
+      "yearMonth": "2021-01",
+      "count": 478
+    },
+    {
+      "yearMonth": "2021-02",
+      "count": 464
+    },
+    {
+      "yearMonth": "2021-03",
+      "count": 568
+    },
+    {
+      "yearMonth": "2021-04",
+      "count": 565
+    },
+    {
+      "yearMonth": "2021-05",
+      "count": 618
+    },
+    {
+      "yearMonth": "2021-06",
+      "count": 705
+    },
+    {
+      "yearMonth": "2021-07",
+      "count": 655
+    },
+    {
+      "yearMonth": "2021-08",
+      "count": 704
+    },
+    {
+      "yearMonth": "2021-09",
+      "count": 688
+    },
+    {
+      "yearMonth": "2021-10",
+      "count": 618
+    },
+    {
+      "yearMonth": "2021-11",
+      "count": 474
+    },
+    {
+      "yearMonth": "2021-12",
+      "count": 568
+    },
+    {
+      "yearMonth": "2022-01",
+      "count": 667
+    },
+    {
+      "yearMonth": "2022-02",
+      "count": 634
+    },
+    {
+      "yearMonth": "2022-03",
+      "count": 713
+    },
+    {
+      "yearMonth": "2022-04",
+      "count": 641
+    },
+    {
+      "yearMonth": "2022-05",
+      "count": 602
+    },
+    {
+      "yearMonth": "2022-06",
+      "count": 512
+    },
+    {
+      "yearMonth": "2022-07",
+      "count": 432
+    },
+    {
+      "yearMonth": "2022-08",
+      "count": 489
+    },
+    {
+      "yearMonth": "2022-09",
+      "count": 524
+    },
+    {
+      "yearMonth": "2022-10",
+      "count": 486
+    },
+    {
+      "yearMonth": "2022-11",
+      "count": 433
+    },
+    {
+      "yearMonth": "2022-12",
+      "count": 426
+    },
+    {
+      "yearMonth": "2023-01",
+      "count": 422
+    },
+    {
+      "yearMonth": "2023-02",
+      "count": 411
+    },
+    {
+      "yearMonth": "2023-03",
+      "count": 376
+    },
+    {
+      "yearMonth": "2023-04",
+      "count": 352
+    },
+    {
+      "yearMonth": "2023-05",
+      "count": 470
+    },
+    {
+      "yearMonth": "2023-06",
+      "count": 435
+    },
+    {
+      "yearMonth": "2023-07",
+      "count": 467
+    },
+    {
+      "yearMonth": "2023-08",
+      "count": 462
+    },
+    {
+      "yearMonth": "2023-09",
+      "count": 431
+    },
+    {
+      "yearMonth": "2023-10",
+      "count": 383
+    },
+    {
+      "yearMonth": "2023-11",
+      "count": 321
+    },
+    {
+      "yearMonth": "2023-12",
+      "count": 820
+    },
+    {
+      "yearMonth": "2024-01",
+      "count": 782
+    },
+    {
+      "yearMonth": "2024-02",
+      "count": 451
+    },
+    {
+      "yearMonth": "2024-03",
+      "count": 458
+    },
+    {
+      "yearMonth": "2024-04",
+      "count": 428
+    },
+    {
+      "yearMonth": "2024-05",
+      "count": 420
+    },
+    {
+      "yearMonth": "2024-06",
+      "count": 392
+    },
+    {
+      "yearMonth": "2024-07",
+      "count": 409
+    },
+    {
+      "yearMonth": "2024-08",
+      "count": 448
+    },
+    {
+      "yearMonth": "2024-09",
+      "count": 439
+    },
+    {
+      "yearMonth": "2024-10",
+      "count": 474
+    },
+    {
+      "yearMonth": "2024-11",
+      "count": 1390
+    },
+    {
+      "yearMonth": "2024-12",
+      "count": 1498
+    },
+    {
+      "yearMonth": "2025-01",
+      "count": 1492
+    },
+    {
+      "yearMonth": "2025-02",
+      "count": 1489
+    },
+    {
+      "yearMonth": "2025-03",
+      "count": 1755
+    },
+    {
+      "yearMonth": "2025-04",
+      "count": 1614
+    },
+    {
+      "yearMonth": "2025-05",
+      "count": 1788
+    },
+    {
+      "yearMonth": "2025-06",
+      "count": 1568
+    },
+    {
+      "yearMonth": "2025-07",
+      "count": 1683
+    },
+    {
+      "yearMonth": "2025-08",
+      "count": 1694
+    },
+    {
+      "yearMonth": "2025-09",
+      "count": 1602
+    },
+    {
+      "yearMonth": "2025-10",
+      "count": 1517
+    },
+    {
+      "yearMonth": "2025-11",
+      "count": 1363
+    },
+    {
+      "yearMonth": "2025-12",
+      "count": 1339
+    },
+    {
+      "yearMonth": "2026-01",
+      "count": 1421
+    },
+    {
+      "yearMonth": "2026-02",
+      "count": 1288
+    },
+    {
+      "yearMonth": "2026-03",
+      "count": 1522
+    },
+    {
+      "yearMonth": "2026-04",
+      "count": 1582
+    },
+    {
+      "yearMonth": "2026-05",
+      "count": 1465
+    },
+    {
+      "yearMonth": "2026-06",
+      "count": 1185
+    },
+    {
+      "yearMonth": "2026-07",
+      "count": 1280
+    },
+    {
+      "yearMonth": "2026-08",
+      "count": 1598
+    },
+    {
+      "yearMonth": "2026-09",
+      "count": 77
+    }
+  ]
+}

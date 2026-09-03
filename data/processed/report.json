@@ -1,0 +1,36 @@
+{
+  "generatedAt": "2026-09-03T19:23:17.294Z",
+  "source": {
+    "name": "Atlanta Police Department crime incident data",
+    "portal": "https://opendata.atlantapd.org",
+    "endpoint": "https://services3.arcgis.com/Et5Qfajgiyosiw4d/ArcGIS/rest/services/OpenDataWebsite_Crime_view/FeatureServer/0",
+    "pulledAt": "2026-09-03",
+    "rowsFetched": 304200
+  },
+  "dataQuality": {
+    "totalRows": 304200,
+    "missingDate": 0,
+    "futureDated": 41,
+    "beforeRecordsBegan": 0,
+    "missingCategory": 37257,
+    "missingNeighborhood": 24449
+  },
+  "usableRowCount": 304159,
+  "headline": {
+    "societyBaselineAvg2021_2024": 6651,
+    "society2025": 18904,
+    "societyPctChangeVsBaseline": 184.2,
+    "society2026RowsSoFar": 11418,
+    "society2026Annualized": 17010,
+    "allOtherOffensesBaselineAvgPerYear2021_2024": 1175,
+    "allOtherOffenses2025": 9824,
+    "allOtherOffensesPctChangeVsBaseline": 736.1,
+    "allOtherOffensesShareOfSocietyIncrease": 70.6,
+    "totalBaselineAvg2021_2024": 51371,
+    "total2025": 64940,
+    "totalPctChangeVsBaseline": 26.4,
+    "propertyBaselineAvg2021_2024": 30589,
+    "property2025": 27484,
+    "propertyPctChangeVsBaseline": -10.2
+  }
+}
