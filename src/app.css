@@ -1,0 +1,103 @@
+/* Newsprint — editorial theme tokens.
+   Palette source: dataviz skill reference palette (validated categorical +
+   status sets). Headline/body faces are system stacks only — no external
+   font loading, so the deployed page has zero third-party network deps. */
+
+:root {
+	color-scheme: light;
+
+	/* chart chrome (validated palette) */
+	--surface-1: #fcfcfb;
+	--page-plane: #f7f5f0;
+	--text-primary: #0b0b0b;
+	--text-secondary: #52514e;
+	--text-muted: #898781;
+	--gridline: #e1e0d9;
+	--baseline: #c3c2b7;
+	--border-hairline: rgba(11, 11, 11, 0.1);
+
+	/* categorical series */
+	--series-property: #2a78d6; /* blue, slot 1 */
+	--series-society: #eb6834; /* orange, slot 2 */
+	--series-person: #1baf7a; /* aqua, slot 3 */
+	--series-highlight: #e34948; /* red, slot 8 -- annotation / step-change marker */
+	--series-context: #c3c2b7; /* muted map background points */
+
+	--rule-color: #0b0b0b;
+	--paper-bg: #f7f5f0;
+	--card-bg: #ffffff;
+
+	--font-headline: Georgia, 'Times New Roman', Times, serif;
+	--font-body: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+	--font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+	:root {
+		color-scheme: dark;
+		--surface-1: #1a1a19;
+		--page-plane: #121211;
+		--text-primary: #ffffff;
+		--text-secondary: #c3c2b7;
+		--text-muted: #898781;
+		--gridline: #2c2c2a;
+		--baseline: #383835;
+		--border-hairline: rgba(255, 255, 255, 0.12);
+
+		--series-property: #3987e5;
+		--series-society: #d95926;
+		--series-person: #199e70;
+		--series-highlight: #e66767;
+		--series-context: #4a4a47;
+
+		--rule-color: #ffffff;
+		--paper-bg: #121211;
+		--card-bg: #1a1a19;
+	}
+}
+
+* {
+	box-sizing: border-box;
+}
+
+html,
+body {
+	margin: 0;
+	padding: 0;
+	background: var(--paper-bg);
+	color: var(--text-primary);
+}
+
+body {
+	font-family: var(--font-body);
+	line-height: 1.5;
+	-webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+	font-family: var(--font-headline);
+	font-weight: 700;
+	line-height: 1.15;
+	margin: 0;
+}
+
+a {
+	color: inherit;
+}
+
+img,
+svg {
+	max-width: 100%;
+	display: block;
+}
+
+.visually-hidden {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip: rect(0 0 0 0);
+	white-space: nowrap;
+}
