@@ -15,6 +15,14 @@ const INDEX_PATH = join(ROOT, 'build/index.html');
 
 const checks = [
 	{
+		name: 'attributes the overall share to all incidents and the category share to Society',
+		test: (html) => {
+			const text = html.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ');
+			return text.includes('63.7% of the overall increase') &&
+				text.includes('70.6% of the increase in Society offenses');
+		}
+	},
+	{
 		name: 'built index.html exists and is non-trivial',
 		test: (html) => html.length > 20000
 	},

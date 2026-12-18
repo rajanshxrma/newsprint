@@ -86,19 +86,19 @@
 			text: `In 2025 that total jumped to ${comma(h.total2025)} — ${pct(h.totalPctChangeVsBaseline)} versus the 2021–2024 average. Something changed.`
 		},
 		{
-			text: `Almost none of the jump came from Property or Person crime. It came from "Society" offenses — the NIBRS category for drug, weapons, and public-order violations — which nearly tripled.`
+			text: `The largest change came from Society offenses, which include drug, weapons and public-order violations. Their count nearly tripled. Property offenses fell.`
 		}
 	];
 
 	const stepChangeSteps = [
 		{
-			text: `To see why, we broke "Society" crimes down by their specific NIBRS offense code. From 2021–2024, that category was dominated by real, specific offenses — mostly Drug/Narcotic Violations, averaging about ${comma(h.allOtherOffensesBaselineAvgPerYear2021_2024)} incidents a year in the catch-all "All Other Offenses" bucket.`
+			text: `From 2021 through 2024, drug and narcotic violations were the most common Society offenses. A separate catch-all code, “All Other Offenses,” averaged ${comma(h.allOtherOffensesBaselineAvgPerYear2021_2024)} reports a year.`
 		},
 		{
 			text: `In 2025, "All Other Offenses" alone accounted for ${comma(h.allOtherOffenses2025)} incidents — more than every other Society offense combined, and ${h.allOtherOffensesShareOfSocietyIncrease}% of the entire category's increase.`
 		},
 		{
-			text: `Plotted month by month, the pattern isn't a gradual rise. It's a step change: near-zero every month through most of 2024, then a jump to 700–900 incidents a month starting that November — and it has stayed there ever since, through 2025 and into 2026.`
+			text: `The monthly count for “All Other Offenses” went from 26 in October 2024 to 718 in November and 840 in December. The change began before the calendar year in the headline.`
 		}
 	];
 
@@ -107,10 +107,10 @@
 </script>
 
 <svelte:head>
-	<title>The 2025 Crime Spike That Wasn't — Newsprint</title>
+	<title>Inside Atlanta’s 2025 Crime Spike | Newsprint</title>
 	<meta
 		name="description"
-		content="Atlanta Police Department data shows crime incidents up 26% in 2025. A neighborhood-by-neighborhood, offense-by-offense look shows most of that increase traces to one catch-all filing code, not a rise in any specific tracked crime."
+		content="Atlanta police logged 64,940 incidents in 2025. A single catch-all offense code accounts for nearly two thirds of the increase over the 2021–2024 average."
 	/>
 </svelte:head>
 
@@ -119,10 +119,10 @@
 		<div class="wordmark">NEWSPRINT</div>
 		<h1>The 2025 Crime Spike in Atlanta's Own Data Doesn't Mean What It Looks Like</h1>
 		<p class="dek">
-			The Atlanta Police Department's public incident data shows total reported crime up
-			{pct(h.totalPctChangeVsBaseline)} in 2025. Almost all of that increase — {h.allOtherOffensesShareOfSocietyIncrease}%
-			— traces to a single catch-all offense code that barely existed in the data before
-			November 2024, not to a rise in any specific tracked crime.
+			Atlanta police logged {comma(h.total2025)} incidents in 2025, up
+			{h.totalPctChangeVsBaseline}% from the 2021–2024 annual average.
+			One code, “All Other Offenses,” accounted for
+			{h.allOtherOffensesShareOfTotalIncrease}% of the overall increase.
 		</p>
 		<p class="byline">
 			By Rajan Sharma &middot; Atlanta Police Department open crime data, incidents reported
@@ -141,9 +141,8 @@
 			and looked for what actually changed.
 		</p>
 		<p>
-			The topline number is alarming on its face. But the department's own data — read
-			carefully, broken down by the specific offense codes that make it up — tells a more
-			interesting and more honest story than "crime is up."
+			To see where the increase came from, we compared each category’s 2025 count with its
+			annual average for 2021–2024. The same years serve as the baseline throughout the story.
 		</p>
 	</section>
 
@@ -243,7 +242,7 @@
 	</section>
 
 	<section class="chart-section">
-		<h2>Meanwhile, the crime most people worry about fell</h2>
+		<h2>Property reports fell as Society reports rose</h2>
 		<div class="stat-row">
 			<div class="stat-tile">
 				<div class="stat-value" style:color="var(--series-property)">{pct(h.propertyPctChangeVsBaseline)}</div>
@@ -259,24 +258,20 @@
 			</div>
 		</div>
 		<p class="section-intro">
-			Burglary, theft, and motor vehicle theft — the crimes that dominate Part I reporting and
-			most people mean when they say "crime" — fell {Math.abs(h.propertyPctChangeVsBaseline)}%
-			from their 2021–2024 average. A reader scanning only the topline "+{h.totalPctChangeVsBaseline}%
-			crime" figure would miss that entirely.
+			Within the Society category, “All Other Offenses” rose from an average of
+			{comma(h.allOtherOffensesBaselineAvgPerYear2021_2024)} reports a year to
+			{comma(h.allOtherOffenses2025)}. That accounts for
+			{h.allOtherOffensesShareOfSocietyIncrease}% of the increase in Society offenses.
+			The share on the front page uses the increase across all categories.
 		</p>
 	</section>
 
 	<section class="prose closing">
-		<h2>What this does — and doesn't — show</h2>
+		<h2>What changed in November 2024?</h2>
 		<p>
-			The data doesn't say why "All Other Offenses" jumped the way it did. That's a specific,
-			answerable question — did APD add a new charge code, change how officers file certain
-			stops, or start logging something (loitering enforcement, MARTA fare/quality-of-life
-			stops) it hadn't tracked separately before? — and it's the next call a reporter on this
-			beat would need to make to APD's records unit. What the public data supports is narrower
-			but still real: the 2025 "crime is up" headline number is driven almost entirely by one
-			offense code's near-vertical step change in late 2024, not by a broad rise across the
-			crime types Atlantans actually experience.
+			The public records show when the count jumped. They cannot tell us whether reporting
+			practices, enforcement or underlying events changed. A question for the department’s
+			records unit is whether officers received new instructions for using this code in late 2024.
 		</p>
 	</section>
 

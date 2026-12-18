@@ -114,6 +114,7 @@ export function buildProcessedData(rawFeatures, meta = {}) {
 		baselineYears.length;
 	const property2025 = yearMap[2025]?.categories.Property ?? 0;
 
+	const totalIncrease = total2025 - totalBaselineAvg;
 	const societyIncrease = society2025 - societyBaselineAvg;
 	const allOtherIncrease = allOther2025 - allOtherBaselineAvgPerYear;
 
@@ -140,6 +141,8 @@ export function buildProcessedData(rawFeatures, meta = {}) {
 			allOtherOffensesPctChangeVsBaseline: round1(
 				(allOther2025 / allOtherBaselineAvgPerYear - 1) * 100
 			),
+			allOtherOffensesShareOfTotalIncrease:
+				totalIncrease !== 0 ? round1((allOtherIncrease / totalIncrease) * 100) : null,
 			allOtherOffensesShareOfSocietyIncrease:
 				societyIncrease !== 0 ? round1((allOtherIncrease / societyIncrease) * 100) : null,
 			totalBaselineAvg2021_2024: Math.round(totalBaselineAvg),

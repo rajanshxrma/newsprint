@@ -66,3 +66,33 @@ describe('full pipeline on the real fixture', () => {
 		}
 	});
 });
+
+describe('share of the increase attributed to All Other Offenses', () => {
+	function rows(year, other, society, property) {
+		const records = (n, category, offense) =>
+			Array.from({ length: n }, () => ({
+				OccurredFromDate: Date.UTC(year, 0, 1),
+				Crime_Against: category,
+				NIBRS_Offense: offense
+			}));
+		return [
+			...records(other, 'Society', 'All Other Offenses'),
+			...records(society, 'Society', 'Other category'),
+			...records(property, 'Property', 'Theft')
+		];
+	}
+
+	const baseline = [2021, 2022, 2023, 2024].flatMap((year) => rows(year, 1, 1, 3));
+
+	it('uses separate denominators for Society and all records', () => {
+		const { headline } = buildProcessedData([...baseline, ...rows(2025, 3, 3, 7)]).report;
+		expect(headline.allOtherOffensesShareOfSocietyIncrease).toBe(50);
+		expect(headline.allOtherOffensesShareOfTotalIncrease).toBe(25);
+	});
+
+	it('leaves the overall share undefined when the total is unchanged', () => {
+		const { headline } = buildProcessedData([...baseline, ...rows(2025, 2, 1, 2)]).report;
+		expect(headline.allOtherOffensesShareOfSocietyIncrease).toBe(100);
+		expect(headline.allOtherOffensesShareOfTotalIncrease).toBeNull();
+	});
+});
