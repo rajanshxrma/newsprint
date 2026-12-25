@@ -80,4 +80,6 @@ In a separate checkout, `npm run fetch-data` writes the current export to
 For a new edition, update both dates and recheck the story, figures and
 tests against that export. The live feed can change retrospectively.
 
+If this helped you, starring the repo is the easiest way to help others find it.
+
 [MIT license](LICENSE) · Rajan Sharma
